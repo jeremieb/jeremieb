@@ -70,9 +70,6 @@ Apps & projects → **https://www.jeremieberduck.com**
 [![YouTube](https://img.shields.io/badge/YouTube-Jeremie%20Berduck-2B2D42?logo=youtube&logoColor=white)](https://youtube.com/@jeremie)
 [![TikTok](https://img.shields.io/badge/TikTok-@jeremie-2B2D42?logo=tiktok&logoColor=white)](https://tiktok.com/@jeremie)
 
-<!-- <a href="https://dev.to/jeremieberduck">
-  <img src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" alt="Jérémie Berduck's DEV Community Profile" height="30" width="30">
-</a> -->
-
 ---
-![My Wakapod listening](<https://api.wakapod.app/staging/public/github-profile/gp_acbe06946ac14d10ad1a7f6b6b8af6a3.PbOZxMbbzSHv9yD0EwTGIk5XOPkOWooOmhOntgjErX4.svg>)
+
+![My Wakapod listening](<https://api.wakapod.app/public/github-profile/gp_8b1b53d119714105994394091fd4f87d.ojBmp1xB5zNtk-nklHGZeOaq_O8mNa3VLaqkXELGHHs.svg>)
