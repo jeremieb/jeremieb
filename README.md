@@ -72,4 +72,4 @@ Apps & projects → **https://www.jeremieberduck.com**
 
 ---
 
-![My Wakapod listening](<https://api.wakapod.app/public/github-profile/gp_8b1b53d119714105994394091fd4f87d.ojBmp1xB5zNtk-nklHGZeOaq_O8mNa3VLaqkXELGHHs.svg>)
+[![My Wakapod listening](<https://api.wakapod.app/public/github-profile/gp_8b1b53d119714105994394091fd4f87d.ojBmp1xB5zNtk-nklHGZeOaq_O8mNa3VLaqkXELGHHs.svg>)](https://wakapod.app)
